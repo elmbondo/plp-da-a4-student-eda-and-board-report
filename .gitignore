@@ -1,0 +1,7 @@
+# Raw data, recreated by generate_data.py
+student_performance.csv
+duka_sales.csv
+
+# Jupyter and Python clutter
+.ipynb_checkpoints/
+__pycache__/
