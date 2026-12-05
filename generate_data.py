@@ -1,7 +1,3 @@
-# ------------------------------------------------------------
-# Both dataset generators from the course notes, left unchanged.
-# Run this once and it writes the two CSV files we work with.
-# ------------------------------------------------------------
 
 # ------------------------------------------------------------
 # Engagement 1: student performance (seed 55)
